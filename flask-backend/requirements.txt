@@ -1,0 +1,6 @@
+flask
+flask-cors
+marshmallow
+networkx
+numpy
+sympy

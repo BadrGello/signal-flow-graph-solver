@@ -22,7 +22,6 @@
     "react-dom": "^19.0.0",
     "react-router-dom": "^7.5.0",
     "reactflow": "^11.11.4",
-    "signal-flow-app": "file:",
     "uuid": "^11.1.0"
   },
   "devDependencies": {
